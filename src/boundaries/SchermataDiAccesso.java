@@ -13,7 +13,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import javax.swing.JPasswordField;
 
-public class SchermataDiAccesso extends JPanel {
+public class SchermataDiAccesso extends PannelloBase {
 
 	private static final long serialVersionUID = 1L;
 	private JTextField tfUsername;
@@ -59,13 +59,4 @@ public class SchermataDiAccesso extends JPanel {
 		add(btnAccedi, "cell 1 3,alignx center");
 
 	}
-
-	public void mostraErrore(String messaggio) {
-		JOptionPane.showMessageDialog(this, messaggio, "Errore di accesso", JOptionPane.ERROR_MESSAGE);
-	}
-
-	public void mostraInfo(String messaggio) {
-		JOptionPane.showMessageDialog(this, messaggio, "Successo", JOptionPane.INFORMATION_MESSAGE);
-	}
-
 }

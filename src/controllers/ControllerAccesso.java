@@ -52,16 +52,16 @@ public class ControllerAccesso {
 				throw new PasswordErrataException();
 			
 			sessioneUtente.setProfiloLoggato(profiloTrovato);
-			schermataDiAccesso.mostraInfo("Login effettuato.");
+			schermataDiAccesso.mostraInfo("Successo", "Login effettuato.");
 //			mainFrame.cambiaSchermata(new SchermataHome());
 			
 		}
 		catch (AccessoException e) {
-			schermataDiAccesso.mostraErrore(e.getMessage());
+			schermataDiAccesso.mostraErrore("Errore di accesso", e.getMessage());
 		}
 		catch (SQLException e) {
 			e.printStackTrace();
-			schermataDiAccesso.mostraErrore("Errore di connessione al database.");
+			schermataDiAccesso.mostraErrore("Errore database", "Errore di connessione al database.");
 		}
 		finally {
 			if (password != null)
