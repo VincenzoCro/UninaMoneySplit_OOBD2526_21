@@ -13,7 +13,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import javax.swing.JPasswordField;
 
-public class SchermataDiAccesso extends PannelloBase {
+public class SchermataAccesso extends PannelloBase {
 
 	private static final long serialVersionUID = 1L;
 	private JTextField tfUsername;
@@ -24,7 +24,7 @@ public class SchermataDiAccesso extends PannelloBase {
 	/**
 	 * Create the panel.
 	 */
-	public SchermataDiAccesso(ControllerAccesso controllerAccesso) {
+	public SchermataAccesso(ControllerAccesso controllerAccesso) {
 		this.controllerAccesso = controllerAccesso;
 		
 		setLayout(new MigLayout("", "[][106.00,grow]", "[][][][]"));

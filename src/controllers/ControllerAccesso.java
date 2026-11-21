@@ -5,7 +5,7 @@ import java.sql.SQLException;
 import java.util.Arrays;
 
 import boundaries.MainFrame;
-import boundaries.SchermataDiAccesso;
+import boundaries.SchermataAccesso;
 import dao.ProfiloDAO;
 //import dao.ProfiloDAOFinto;
 import entities.Profilo;
@@ -20,7 +20,7 @@ public class ControllerAccesso {
 	private SessioneUtente sessioneUtente;
 	private ProfiloDAO profiloDAO;
 	private MainFrame mainFrame;
-	private SchermataDiAccesso schermataDiAccesso;
+	private SchermataAccesso schermataAccesso;
 
 	public static void main(String[] args) {
 		
@@ -31,9 +31,9 @@ public class ControllerAccesso {
 		sessioneUtente = new SessioneUtente();
 		
 		mainFrame = new MainFrame();
-		schermataDiAccesso = new SchermataDiAccesso(this);
+		schermataAccesso = new SchermataAccesso(this);
 		
-		mainFrame.cambiaSchermata(schermataDiAccesso);
+		mainFrame.cambiaSchermata(schermataAccesso);
 		mainFrame.setVisible(true);
 	}
 
@@ -52,16 +52,16 @@ public class ControllerAccesso {
 				throw new PasswordErrataException();
 			
 			sessioneUtente.setProfiloLoggato(profiloTrovato);
-			schermataDiAccesso.mostraInfo("Successo", "Login effettuato.");
+			schermataAccesso.mostraInfo("Successo", "Login effettuato.");
 //			mainFrame.cambiaSchermata(new SchermataHome());
 			
 		}
 		catch (AccessoException e) {
-			schermataDiAccesso.mostraErrore("Errore di accesso", e.getMessage());
+			schermataAccesso.mostraErrore("Errore di accesso", e.getMessage());
 		}
 		catch (SQLException e) {
 			e.printStackTrace();
-			schermataDiAccesso.mostraErrore("Errore database", "Errore di connessione al database.");
+			schermataAccesso.mostraErrore("Errore database", "Errore di connessione al database.");
 		}
 		finally {
 			if (password != null)
