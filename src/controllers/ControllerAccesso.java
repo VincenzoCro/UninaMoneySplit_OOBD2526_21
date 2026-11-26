@@ -70,16 +70,26 @@ public class ControllerAccesso {
 	}
 	
 	private void validaCredenziali(String username, char[] password) throws CredenzialiErrateException{
-		
+		validaCampo(username);
+		validaCampo(password);
+	}
+	
+	private void validaCampo(String username) throws CredenzialiErrateException {
+	
 		if (username == null || username.isBlank())
 			throw new CredenzialiErrateException("Inserire username.");
-		
-		if(password == null || password.length == 0) {
-			throw new CredenzialiErrateException("Inserire password.");
-		}
-		
 		//Regole sulla lunghezza dei campi future
-		
 	}
+	
+	private void validaCampo(char[] password) throws CredenzialiErrateException {
+		
+		if(password == null || password.length == 0)
+			throw new CredenzialiErrateException("Inserire password.");
+		//Regole sulla lunghezza dei campi future
+	}
+	
+	//public void registraProfilo(String username, char[] password, char[] passwordRipetuta) {
+		
+	//}
 
 }
