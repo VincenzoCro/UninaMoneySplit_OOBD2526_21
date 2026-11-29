@@ -49,6 +49,7 @@ public class SchermataRegistrazione extends PannelloBase {
 		JButton btnIndietro = new JButton("Indietro");
 		btnIndietro.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
+				controllerAccesso.navigaASchermataAccesso();
 			}
 		});
 		add(btnIndietro, "flowx,cell 1 4,alignx center");
@@ -56,6 +57,12 @@ public class SchermataRegistrazione extends PannelloBase {
 		JButton btnConferma = new JButton("Conferma");
 		btnConferma.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
+				try {
+					controllerAccesso.registraProfilo(tfUsername.getText(), pfPassword1.getPassword(), pfPassword2.getPassword());
+				}
+				catch (Exception ex) {
+					
+				}
 			}
 		});
 		add(btnConferma, "cell 1 4,alignx center");

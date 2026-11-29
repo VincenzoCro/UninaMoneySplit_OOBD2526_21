@@ -43,6 +43,11 @@ public class SchermataAccesso extends PannelloBase {
 		add(pfPassword, "cell 1 1,growx");
 		
 		JButton btnRegistrati = new JButton("Registrati");
+		btnRegistrati.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				controllerAccesso.navigaASchermataRegistrazione();
+			}
+		});
 		add(btnRegistrati, "flowx,cell 1 3,alignx center");
 		
 		JButton btnAccedi = new JButton("Accedi");

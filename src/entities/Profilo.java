@@ -1,7 +1,7 @@
 package entities;
 
 import java.sql.Date;
-
+import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 
@@ -19,7 +19,14 @@ public class Profilo {
 	
 	public Profilo(String username, char[] password) {
 		this.username = username;
-		this.password = password;
+		
+		if (password != null) {
+			//Assegnazione di una copia della password, per poter eliminare
+			//in memoria array di char contenenti la possibile password all'inserimento
+		    this.password = Arrays.copyOf(password, password.length);
+		} else {
+		    this.password = null;
+		}
 	}
 	
 	@Override
