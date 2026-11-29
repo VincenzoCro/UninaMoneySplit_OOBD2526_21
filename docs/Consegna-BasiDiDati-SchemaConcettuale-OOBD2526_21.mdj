@@ -734,7 +734,7 @@
 											"top": 837,
 											"width": 135,
 											"height": 13,
-											"text": "+Stato: statoInvito[1]",
+											"text": "+Stato: StatoInvito[1]",
 											"horizontalAlignment": 0
 										}
 									],
@@ -2024,7 +2024,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1120,
-									"top": 1160,
+									"top": 1163,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -2046,7 +2046,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1120,
-									"top": 1145,
+									"top": 1148,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -2068,7 +2068,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1120,
-									"top": 1190,
+									"top": 1193,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -2157,7 +2157,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1416,
-									"top": 1159,
+									"top": 1162,
 									"width": 50.93994140625,
 									"height": 13,
 									"alpha": -0.4506614525562149,
@@ -2180,7 +2180,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1443,
-									"top": 1146,
+									"top": 1149,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -2200,7 +2200,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1441,
-									"top": 1187,
+									"top": 1190,
 									"width": 19.5126953125,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -2253,7 +2253,7 @@
 							"tail": {
 								"$ref": "AAAAAAGdubjwd5UMG3E="
 							},
-							"points": "1120:688;1120:1181;1472:1181",
+							"points": "1120:688;1120:1184;1472:1184",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGdux+XW7b8iNc="
@@ -2635,7 +2635,7 @@
 											"top": 1254,
 											"width": 181.29248046875,
 											"height": 13,
-											"text": "«derive»+Quota: DOUBLE[1..*]",
+											"text": "+Quota: DOUBLE[1..*]",
 											"horizontalAlignment": 0
 										}
 									],
@@ -2751,7 +2751,7 @@
 							"tail": {
 								"$ref": "AAAAAAGdzeU7p5MxYCw="
 							},
-							"points": "1120:1223;1120:1181;1295:1181"
+							"points": "1120:1223;1120:1184;1295:1184"
 						},
 						{
 							"_type": "UMLTextView",
@@ -4387,7 +4387,7 @@
 											"top": 972,
 											"width": 117.34619140625,
 											"height": 13,
-											"text": "statoInvito"
+											"text": "StatoInvito"
 										},
 										{
 											"_type": "LabelView",
@@ -4531,7 +4531,7 @@
 											"top": 995,
 											"width": 117.34619140625,
 											"height": 13,
-											"text": "inAttesa",
+											"text": "IN_ATTESA",
 											"horizontalAlignment": 0
 										},
 										{
@@ -4549,7 +4549,7 @@
 											"top": 1010,
 											"width": 117.34619140625,
 											"height": 13,
-											"text": "accettato",
+											"text": "ACCETTATO",
 											"horizontalAlignment": 0
 										},
 										{
@@ -4567,7 +4567,7 @@
 											"top": 1025,
 											"width": 117.34619140625,
 											"height": 13,
-											"text": "rifiutato",
+											"text": "RIFIUTATO",
 											"horizontalAlignment": 0
 										}
 									],
@@ -5804,7 +5804,7 @@
 								"$ref": "AAAAAAGdzeU7p5Mv79Q="
 							},
 							"name": "Quota",
-							"stereotype": "derive",
+							"stereotype": "",
 							"type": "DOUBLE",
 							"multiplicity": "1..*"
 						}
@@ -5913,7 +5913,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "statoInvito",
+					"name": "StatoInvito",
 					"literals": [
 						{
 							"_type": "UMLEnumerationLiteral",
@@ -5921,7 +5921,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiHenGgPQIXSI="
 							},
-							"name": "inAttesa"
+							"name": "IN_ATTESA"
 						},
 						{
 							"_type": "UMLEnumerationLiteral",
@@ -5929,7 +5929,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiHenGgPQIXSI="
 							},
-							"name": "accettato"
+							"name": "ACCETTATO"
 						},
 						{
 							"_type": "UMLEnumerationLiteral",
@@ -5937,7 +5937,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGiHenGgPQIXSI="
 							},
-							"name": "rifiutato"
+							"name": "RIFIUTATO"
 						}
 					]
 				}
