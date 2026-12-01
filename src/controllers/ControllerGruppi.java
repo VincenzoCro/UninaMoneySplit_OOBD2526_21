@@ -13,4 +13,11 @@ public class ControllerGruppi {
 	private InvitoDAO invitoDAO;
 	private PartecipazioneDAO partecipazioneDAO;
 	private GruppoDAO gruppoDAO;
+	private final Navigatore navigatore;
+	
+	public ControllerGruppi(SessioneUtente sessioneUtente, Navigatore navigatore) {
+		// TODO Auto-generated constructor stub
+		this.sessioneUtente = sessioneUtente;
+		this.navigatore = navigatore;
+	}
 }

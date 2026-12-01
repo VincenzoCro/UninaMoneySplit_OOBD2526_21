@@ -49,7 +49,7 @@ public class SchermataRegistrazione extends PannelloBase {
 		JButton btnIndietro = new JButton("Indietro");
 		btnIndietro.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
-				controllerAccesso.navigaASchermataAccesso();
+				controllerAccesso.tornaIndietro();
 			}
 		});
 		add(btnIndietro, "flowx,cell 1 4,alignx center");

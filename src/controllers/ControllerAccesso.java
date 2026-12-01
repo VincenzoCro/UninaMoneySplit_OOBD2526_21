@@ -2,8 +2,10 @@ package controllers;
 
 import java.sql.SQLException;
 import java.util.Arrays;
+import java.util.function.Supplier;
 
 import boundaries.MainFrame;
+import boundaries.PannelloBase;
 import boundaries.SchermataAccesso;
 import boundaries.SchermataRegistrazione;
 import dao.ProfiloDAO;
@@ -22,22 +24,27 @@ public class ControllerAccesso {
 	
 	private SessioneUtente sessioneUtente;
 	private ProfiloDAO profiloDAO;
-	private MainFrame mainFrame;
 	private SchermataAccesso schermataAccesso;
 	private SchermataRegistrazione schermataRegistrazione;
+	private final Navigatore navigatore;
 
 	public static void main(String[] args) {
 		
-		ControllerAccesso controllerAccesso = new ControllerAccesso();
+		new ControllerAccesso();
 	}
 	
 	public ControllerAccesso() {
 		sessioneUtente = new SessioneUtente();
+		MainFrame mainFrame = new MainFrame();
+		navigatore = new Navigatore(mainFrame);
 		
-		mainFrame = new MainFrame();
-		schermataAccesso = new SchermataAccesso(this);
-		
-		mainFrame.cambiaSchermata(schermataAccesso);
+		navigatore.impostaSchermataRadice(new Supplier<PannelloBase>() {
+			@Override
+			public PannelloBase get() {
+				schermataAccesso = new SchermataAccesso(ControllerAccesso.this);
+				return schermataAccesso;
+			}
+		});
 		mainFrame.setVisible(true);
 	}
 
@@ -57,8 +64,7 @@ public class ControllerAccesso {
 			
 			sessioneUtente.setProfiloLoggato(profiloTrovato);
 			schermataAccesso.mostraInfo("Successo", "Login effettuato.");
-//			mainFrame.cambiaSchermata(new SchermataHome());
-			
+			new ControllerGruppi(sessioneUtente, navigatore);
 		}
 		catch (AccessoException e) {
 			schermataAccesso.mostraErrore("Errore di accesso.", e.getMessage());
@@ -116,8 +122,7 @@ public class ControllerAccesso {
 			
 			schermataRegistrazione.mostraInfo("Successo", "Registrazione effettuata.");
 			
-			schermataAccesso = new SchermataAccesso(this);
-			mainFrame.cambiaSchermata(schermataAccesso);
+			navigatore.tornaIndietro();
 		}
 		catch (AccessoException e) {
 			schermataRegistrazione.mostraErrore("Registrazione non riuscita.", e.getMessage());
@@ -139,13 +144,16 @@ public class ControllerAccesso {
 	}
 
 	public void navigaASchermataRegistrazione() {
-		schermataRegistrazione = new SchermataRegistrazione(this);
-		mainFrame.cambiaSchermata(schermataRegistrazione);
+		navigatore.navigaA(new Supplier<PannelloBase>() {
+			@Override
+			public PannelloBase get() {
+				schermataRegistrazione = new SchermataRegistrazione(ControllerAccesso.this);
+				return schermataRegistrazione;
+			}
+		});
 	}
-
-	public void navigaASchermataAccesso() {
-		schermataAccesso = new SchermataAccesso(this);
-		mainFrame.cambiaSchermata(schermataAccesso);
+	
+	public void tornaIndietro() {
+		navigatore.tornaIndietro();
 	}
-
 }
