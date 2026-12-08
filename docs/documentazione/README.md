@@ -46,8 +46,11 @@ Indicare a quale livello appartiene (`Entity`, `Boundary`, `Control`, `DAO`) e q
 - **Responsabilità principali:** Cosa fa questa classe.
 - **Classi coinvolte:** Con quali altre classi interagisce (es. il Controller chiama `ProfiloDAO` e aggiorna `SchermataAccesso`).
 
-## Attributi e metodi rilevanti
-- `nomeMetodo(parametri)`: Descrizione sintetica di input, comportamento e valore restituito o eccezioni lanciate.
+## Attributi
+- `nomeAttributo`: Descrizione del ruolo dell'attributo.
+
+## Metodi rilevanti
+- `nomeMetodo()`: Descrizione sintetica di input, comportamento e valore restituito o eccezioni lanciate.
 
 ## Scelte progettuali
 - Motivazione delle scelte tecniche adottate (es. uso di `char[]` per le password, pattern Singleton/Factory, gestione delle eccezioni personalizzate).
