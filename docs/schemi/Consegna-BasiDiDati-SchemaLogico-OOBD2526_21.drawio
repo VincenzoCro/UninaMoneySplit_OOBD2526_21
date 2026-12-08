@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Pagina-1" id="sV8E-TiqWK5N0-A9YeQD">
-    <mxGraphModel dx="1911" dy="695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1509" dy="357" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -40,7 +40,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#99FFFF;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;GRUPPO&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-380" y="350" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;idGruppo&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;IdGruppo&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-380" y="390" as="geometry" />
         </mxCell>
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Nome&lt;/font&gt;" vertex="1">
@@ -61,7 +61,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 153);&quot;&gt;Username&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-140" y="550" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;idGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;IdGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-20" y="550" as="geometry" />
         </mxCell>
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 153);&quot;&gt;UsernameProprietario&lt;/u&gt;&lt;/font&gt;" vertex="1">
@@ -73,7 +73,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CC99FF;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;SPESA_COMUNE&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-380" y="830" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;idSpesa&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;IdSpesa&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-380" y="710" as="geometry" />
         </mxCell>
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Descrizione&lt;/font&gt;" vertex="1">
@@ -94,7 +94,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-78" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;IdGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="340" y="710" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;idSpesa&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;IdSpesa&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-380" y="870" as="geometry" />
         </mxCell>
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Descrizione&lt;/font&gt;" vertex="1">
@@ -112,7 +112,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Pagante&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="220" y="870" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;idGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;IdGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="340" y="870" as="geometry" />
         </mxCell>
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF99FF;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;b&gt;QUOTA_SPESA&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -124,7 +124,7 @@
         <mxCell id="isG3hTzp_4TyhTJ5wb3N-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 153);&quot;&gt;Username&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-260" y="1030" as="geometry" />
         </mxCell>
-        <mxCell id="isG3hTzp_4TyhTJ5wb3N-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(204, 153, 255);&quot;&gt;idSpesa&lt;/u&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="isG3hTzp_4TyhTJ5wb3N-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(204, 153, 255);&quot;&gt;IdSpesa&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-140" y="1030" as="geometry" />
         </mxCell>
         <mxCell id="HA4k7dsJNqYLlFfVrQI9-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Data&lt;/font&gt;" vertex="1">
@@ -133,7 +133,7 @@
         <mxCell id="HA4k7dsJNqYLlFfVrQI9-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;Stato&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="100" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="cQ00PNZdO3UDuwASbsNG-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;idGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="cQ00PNZdO3UDuwASbsNG-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;libertine&quot;&gt;&lt;u style=&quot;background-color: rgb(153, 255, 255);&quot;&gt;IdGruppo&lt;/u&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="-140" y="230" as="geometry" />
         </mxCell>
         <mxCell id="0Y3oNrGysebdlwIIYEYE-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;↪PROFILO&amp;nbsp;&lt;/font&gt;" vertex="1">
