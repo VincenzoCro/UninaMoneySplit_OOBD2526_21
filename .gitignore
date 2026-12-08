@@ -7,3 +7,4 @@ bin/
 # Ignora configurazioni locali dell'ambiente ed eventuali log
 .metadata/
 *.log
+desktop.ini
