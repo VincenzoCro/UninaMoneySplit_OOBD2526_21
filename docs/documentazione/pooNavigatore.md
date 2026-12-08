@@ -1,4 +1,4 @@
-# Componente: <Navigatore>
+# Componente: `<Navigatore>`
 
 ## Ruolo architetturale (EDBC)
 Controller specializzato per la navigazione di pannelli di tipo `PannelloBase`. Rende più agevole potenziali aggiornamenti della navigazione e riduce problemi di dipendenza tra i controllers che gestiscono la logica di business dell'applicativo.
@@ -12,7 +12,7 @@ Controller specializzato per la navigazione di pannelli di tipo `PannelloBase`. 
 - `cronologia`: una double-edged queue di Supplier di PannelloBase, implementata tramite un'array dinamico circolare, utilizzato principalmente come uno **stack (LIFO)** contenente elementi di tipo `Supplier<PannelloBase>`, che implementano l'interfaccia `Supplier<T>` per immagazzinare metodi per la creazione di pannelli (dettagli in scelte progettuali).
 
 ## Metodi rilevanti
-- `impostaSchermataRadice(Supplier<PannelloBase>)`: pulisce `cronologia` ed imposta una schermata base chiamando `navigaA` da cui inizia la navigazione e con cui è possibile ritornare tramite il metodo `tornaIndietro()`.
+- `impostaSchermataRadice(Supplier<PannelloBase>)`: pulisce `cronologia` ed imposta una schermata base chiamando `navigaA` da cui inizia la navigazione e a cui è possibile ritornare tramite il metodo `tornaIndietro()`.
 - `navigaA(Supplier<PannelloBase>)`: aggiunge il supplier alla pila, di fatto conservando le istruzioni per creare il pannello, crea un pannello sfruttando le stesse istruzioni chiamando il metodo get() del supplier e aggiorna `mainFrame` mostrando il pannello.
 - `tornaIndietro()`: permette di risalire alla schermata radice. Se `cronologia` contiene almeno due elementi, elimina il suo ultimo elemento, che contiene le istruzioni per creare il pannello corrente, analizza il precedente che contiene le istruzioni per creare il pannello precedente e le sfrutta per creare il pannello aggiornato.
 
