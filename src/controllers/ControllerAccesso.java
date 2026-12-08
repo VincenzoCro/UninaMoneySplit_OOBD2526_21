@@ -10,12 +10,11 @@ import dao.ProfiloDAO;
 //import dao.ProfiloDAOFinto;
 import entities.Profilo;
 import entities.SessioneUtente;
-import exceptions.AccessoException;
-import exceptions.CredenzialiErrateException;
+import exceptions.AppException;
+import exceptions.CampoNonValidoException;
 import exceptions.PasswordErrataException;
-import exceptions.PasswordsInseriteDifferentiException;
+import exceptions.PasswordsDifferentiException;
 import exceptions.ProfiloNonTrovatoException;
-import exceptions.RegistrazioneException;
 import exceptions.UsernameNonDisponibileException;
 
 public class ControllerAccesso {
@@ -60,7 +59,7 @@ public class ControllerAccesso {
 //			mainFrame.cambiaSchermata(new SchermataHome());
 			
 		}
-		catch (AccessoException e) {
+		catch (AppException e) {
 			schermataAccesso.mostraErrore("Errore di accesso.", e.getMessage());
 		}
 		catch (SQLException e) {
@@ -73,28 +72,28 @@ public class ControllerAccesso {
 		}
 	}
 	
-	private void validaCredenziali(String username, char[] password) throws CredenzialiErrateException{
+	private void validaCredenziali(String username, char[] password) throws CampoNonValidoException{
 		validaCampo(username);
 		validaCampo(password);
 	}
 	
-	private void validaCredenziali(String username, char[] password, char[] passwordRipetuta) throws CredenzialiErrateException{
+	private void validaCredenziali(String username, char[] password, char[] passwordRipetuta) throws CampoNonValidoException{
 		validaCampo(username);
 		validaCampo(password);
 		validaCampo(passwordRipetuta);
 	}
 	
-	private void validaCampo(String username) throws CredenzialiErrateException {
+	private void validaCampo(String username) throws CampoNonValidoException {
 	
 		if (username == null || username.isBlank())
-			throw new CredenzialiErrateException("Inserire username.");
+			throw new CampoNonValidoException("Inserire username.");
 		//Regole sulla lunghezza dei campi future
 	}
 	
-	private void validaCampo(char[] password) throws CredenzialiErrateException {
+	private void validaCampo(char[] password) throws CampoNonValidoException {
 		
 		if (password == null || password.length == 0)
-			throw new CredenzialiErrateException("Inserire password.");
+			throw new CampoNonValidoException("Inserire password.");
 		//Regole sulla lunghezza dei campi future
 	}
 	
@@ -106,7 +105,7 @@ public class ControllerAccesso {
 			
 			validaCredenziali(username, password, passwordRipetuta);
 			if (!Arrays.equals(password, passwordRipetuta))
-				throw new PasswordsInseriteDifferentiException();
+				throw new PasswordsDifferentiException();
 			
 			if (profiloDAO.getProfiloByUsername(username) != null)
 				throw new UsernameNonDisponibileException();
@@ -119,10 +118,7 @@ public class ControllerAccesso {
 			schermataAccesso = new SchermataAccesso(this);
 			mainFrame.cambiaSchermata(schermataAccesso);
 		}
-		catch (AccessoException e) {
-			schermataRegistrazione.mostraErrore("Registrazione non riuscita.", e.getMessage());
-		}
-		catch (RegistrazioneException e) {
+		catch (AppException e) {
 			schermataRegistrazione.mostraErrore("Registrazione non riuscita.", e.getMessage());
 		}
 		catch (SQLException e) {
