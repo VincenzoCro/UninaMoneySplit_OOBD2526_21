@@ -1,4 +1,4 @@
-# Componente: `<Navigatore>`
+# Componente: `Navigatore`
 
 ## Ruolo architetturale (EDBC)
 Controller specializzato per la navigazione di pannelli di tipo `PannelloBase`. Rende più agevole potenziali aggiornamenti della navigazione e riduce problemi di dipendenza tra i controllers che gestiscono la logica di business dell'applicativo.

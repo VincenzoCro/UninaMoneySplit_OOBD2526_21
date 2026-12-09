@@ -1,4 +1,4 @@
-﻿# Componente: `<ControllerAccesso>`
+﻿# Componente: `ControllerAccesso`
 
 ## Ruolo architetturale (EDBC)
 Controller guardiano delle porte dell'applicazione, dedicato alle operazioni di accesso e di registrazione.

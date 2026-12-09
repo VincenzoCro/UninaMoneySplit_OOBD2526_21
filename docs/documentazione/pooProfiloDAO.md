@@ -1,4 +1,4 @@
-# Componente: `<ProfiloDAO>`
+# Componente: `ProfiloDAO`
 
 ## Ruolo architetturale (EDBC)
 Interfaccia appartenente al livello **DAO** usata per l'accesso ai dati di ogni oggetto `Profilo`.

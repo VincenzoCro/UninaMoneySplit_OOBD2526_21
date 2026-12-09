@@ -1,4 +1,4 @@
-# Componente: `<Profilo>`
+# Componente: `Profilo`
 
 ## Ruolo architetturale (EDBC)
 **Entity** rappresentante dei fruitori dell'applicazione.
