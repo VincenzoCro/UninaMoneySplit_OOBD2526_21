@@ -16,7 +16,7 @@
 
 ## Metodi rilevanti
 - `equals(Object obj): boolean`: Verifica l'uguaglianza logica tra due oggetti di questa classe confrontando i campi `username`.
-- `hashCode() : int` — Restituisce il codice hash calcolato sullo `username`, garantendo la coerenza con `equals`.
+- `hashCode() : int`: Restituisce il codice hash calcolato sullo `username`, garantendo la coerenza con `equals`.
 
 ## Scelte progettuali
 - **Copia difensiva della password:** Il costruttore inizializza l'attributo `password` eseguendo una copia dell'array ricevuto (`Arrays.copyOf`). Ciò evita problemi di *aliasing*: permette al `ControllerAccesso` di azzerare in sicurezza il proprio array temporaneo tramite `Arrays.fill(password, '\0')` nel blocco `finally` senza cancellare involontariamente la password appena memorizzata nell'oggetto `Profilo`.
