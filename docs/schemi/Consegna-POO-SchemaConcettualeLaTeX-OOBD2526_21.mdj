@@ -8204,7 +8204,7 @@
 											"top": 1152,
 											"width": 382.1513671875,
 											"height": 13,
-											"text": "+autenticaUtente(username: String, password: char[.]): Profilo",
+											"text": "+getProfiloByUsername(username: String): Profilo",
 											"horizontalAlignment": 0
 										},
 										{
@@ -8222,7 +8222,7 @@
 											"top": 1167,
 											"width": 382.1513671875,
 											"height": 13,
-											"text": "+cercaUtentePerUsername(username: String): Profilo",
+											"text": "+salvaProfilo(nuovoProfilo: Profilo): void",
 											"horizontalAlignment": 0
 										}
 									],
@@ -8498,20 +8498,6 @@
 							"propertyLabel": {
 								"$ref": "AAAAAAGenZiw/Mxguc0="
 							}
-						},
-						{
-							"_type": "UMLTextView",
-							"_id": "AAAAAAGenZjHutBLyLs=",
-							"_parent": {
-								"$ref": "AAAAAAFF+qBtyKM79qY="
-							},
-							"font": "Arial;13;0",
-							"parentStyle": false,
-							"left": 680,
-							"top": 1184,
-							"width": 183,
-							"height": 116,
-							"text": "Tutti i DAO sono singleton instanziati solo tramite costruttore privato qualora non esistesse l'unica istanza di cui si ha bisogno. Verranno solo usati dai DAO. (il tutto è implementato tramite metodo e attributo static)"
 						},
 						{
 							"_type": "UMLAssociationView",
@@ -21816,7 +21802,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGenTycyTuD8ck="
 							},
-							"name": "autenticaUtente",
+							"name": "getProfiloByUsername",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -21826,16 +21812,6 @@
 									},
 									"name": "username",
 									"type": "String"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGenUmSXot6mZw=",
-									"_parent": {
-										"$ref": "AAAAAAGenUY2XomPF+A="
-									},
-									"name": "password",
-									"type": "char",
-									"multiplicity": "."
 								},
 								{
 									"_type": "UMLParameter",
@@ -21856,7 +21832,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGenTycyTuD8ck="
 							},
-							"name": "cercaUtentePerUsername",
+							"name": "salvaProfilo",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -21864,8 +21840,10 @@
 									"_parent": {
 										"$ref": "AAAAAAGeoThnM0t8XN0="
 									},
-									"name": "username",
-									"type": "String"
+									"name": "nuovoProfilo",
+									"type": {
+										"$ref": "AAAAAAGdubjwd5UK0kM="
+									}
 								},
 								{
 									"_type": "UMLParameter",
@@ -21873,9 +21851,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGeoThnM0t8XN0="
 									},
-									"type": {
-										"$ref": "AAAAAAGdubjwd5UK0kM="
-									},
+									"type": "void",
 									"direction": "return"
 								}
 							]
