@@ -65,7 +65,7 @@ public class SchermataHome extends PannelloBase {
 		pannelloListaGruppi.removeAll();
 		
 		JLabel lblNessunGruppo = new JLabel("Non fai ancora parte di alcun gruppo.");
-		pannelloListaGruppi.add(lblNessunGruppo, "gaptop 20");
+		pannelloListaGruppi.add(lblNessunGruppo, "pushy, aligny center");
 		
 		pannelloListaGruppi.revalidate();
         pannelloListaGruppi.repaint();
@@ -80,5 +80,13 @@ public class SchermataHome extends PannelloBase {
             }
         });
 		pannelloListaGruppi.add(riga);
+		pannelloListaGruppi.revalidate();
+		pannelloListaGruppi.repaint();
+	}
+	
+	public void svuotaListaGruppi() {
+		pannelloListaGruppi.removeAll();
+		pannelloListaGruppi.revalidate();
+		pannelloListaGruppi.repaint();
 	}
 }

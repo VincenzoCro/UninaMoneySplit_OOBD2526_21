@@ -1,6 +1,7 @@
 package entities;
 
 import java.sql.Date;
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Set;
 
@@ -15,6 +16,13 @@ public class Gruppo {
 	private Profilo proprietario;
 	private Set<Partecipazione> partecipazioni;   //Usare un Set garantisce unicità
 	private List<Spesa> spese;
+	
+	public Gruppo(Long id, String nome, String descrizione) {
+		this.id = id;
+		this.nome = nome;
+		this.descrizione = descrizione;
+		this.dataCreazione = Date.valueOf(LocalDate.now());
+	}
 	
 	public Long getId() {
 		return id;
