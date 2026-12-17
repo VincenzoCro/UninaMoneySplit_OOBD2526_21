@@ -15,4 +15,20 @@ public class Gruppo {
 	private Profilo proprietario;
 	private Set<Partecipazione> partecipazioni;   //Usare un Set garantisce unicità
 	private List<Spesa> spese;
+	
+	public Long getId() {
+		return id;
+	}
+	public String getNome() {
+		return nome;
+	}
+	public String getDescrizione() {
+		return descrizione;
+	}
+	public Date getDataCreazione() {
+		return dataCreazione;
+	}
+	public Set<Partecipazione> getPartecipazioni() {
+		return partecipazioni;
+	}
 }
