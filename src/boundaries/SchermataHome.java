@@ -4,8 +4,15 @@ import javax.swing.JPanel;
 import javax.swing.JScrollPane;
 
 import controllers.ControllerGruppi;
+import entities.Gruppo;
 
 import javax.swing.JLabel;
+
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
+import java.sql.Date;
+import java.util.ArrayList;
+
 import javax.swing.JButton;
 
 public class SchermataHome extends PannelloBase {
@@ -13,6 +20,7 @@ public class SchermataHome extends PannelloBase {
 	private static final long serialVersionUID = 1L;
 	
 	private ControllerGruppi controllerGruppi;
+	private JPanel pannelloListaGruppi;
 
 	/**
 	 * Create the panel.
@@ -48,8 +56,29 @@ public class SchermataHome extends PannelloBase {
 		JScrollPane scrollPaneGruppi = new JScrollPane();
 		pannelloCard.add(scrollPaneGruppi, "cell 0 1,span 2,grow");
 		
-		JPanel pannelloListaGruppi = new JPanel();
+		pannelloListaGruppi = new JPanel();
 		scrollPaneGruppi.setViewportView(pannelloListaGruppi);
 		pannelloListaGruppi.setLayout(new MigLayout("wrap 1, fillx, insets 0", "[grow, fill]", "[]"));
+	}
+
+	public void mostraNessunGruppo() {
+		pannelloListaGruppi.removeAll();
+		
+		JLabel lblNessunGruppo = new JLabel("Non fai ancora parte di alcun gruppo.");
+		pannelloListaGruppi.add(lblNessunGruppo, "gaptop 20");
+		
+		pannelloListaGruppi.revalidate();
+        pannelloListaGruppi.repaint();
+	}
+	
+	public void aggiungiRigaGruppo(Long idGruppo, String nome, String descrizione, int numeroMembri, Date data) {
+		RigaGruppo riga = new RigaGruppo(idGruppo, nome, descrizione, numeroMembri, data);
+		riga.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                controllerGruppi.gruppoSelezionato(idGruppo);
+            }
+        });
+		pannelloListaGruppi.add(riga);
 	}
 }
