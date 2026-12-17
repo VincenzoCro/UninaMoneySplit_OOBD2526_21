@@ -9,7 +9,7 @@ import boundaries.PannelloBase;
 import boundaries.SchermataAccesso;
 import boundaries.SchermataRegistrazione;
 import dao.ProfiloDAO;
-//import dao.ProfiloDAOFinto;
+import dao.ProfiloDAOFinto;
 import entities.Profilo;
 import entities.SessioneUtente;
 import exceptions.AppException;
@@ -21,7 +21,7 @@ import exceptions.UsernameNonDisponibileException;
 
 public class ControllerAccesso {
 	
-	private SessioneUtente sessioneUtente;
+	private final SessioneUtente sessioneUtente;
 	private ProfiloDAO profiloDAO;
 	private SchermataAccesso schermataAccesso;
 	private SchermataRegistrazione schermataRegistrazione;
@@ -36,6 +36,7 @@ public class ControllerAccesso {
 		sessioneUtente = new SessioneUtente();
 		MainFrame mainFrame = new MainFrame();
 		navigatore = new Navigatore(mainFrame);
+		profiloDAO = new ProfiloDAOFinto();
 		
 		navigatore.impostaSchermataRadice(new Supplier<PannelloBase>() {
 			@Override
