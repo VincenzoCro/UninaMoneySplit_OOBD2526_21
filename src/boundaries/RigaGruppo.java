@@ -12,16 +12,11 @@ import javax.swing.JLabel;
 public class RigaGruppo extends JPanel {
 
 	private static final long serialVersionUID = 1L;
-	
-	private Long idGruppo;
 
 	/**
 	 * Create the panel.
 	 */
 	public RigaGruppo(Long idGruppo, String nome, String descrizione, int numeroMembri, Date data) {
-		
-		if(idGruppo != null)
-			this.idGruppo = idGruppo;
 		
 		setLayout(new MigLayout("insets 10", "[]15[grow]25[]", "[]8[]"));
 		
@@ -40,9 +35,4 @@ public class RigaGruppo extends JPanel {
 		JLabel lblDataCreazione = new JLabel(data != null ? new SimpleDateFormat("dd/MM/yyyy").format(data) : "--/--/----");
 		add(lblDataCreazione, "cell 2 0");
 	}
-	
-	public Long getIdGruppo() {
-		return idGruppo;
-	}
-
 }
