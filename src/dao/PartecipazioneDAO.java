@@ -1,6 +1,8 @@
 package dao;
 
+import entities.Gruppo;
+
 public interface PartecipazioneDAO {
 
-	public int contaMembriGruppo(Long idGruppo);
+	public int contaMembriGruppo(Gruppo gruppo);
 }
