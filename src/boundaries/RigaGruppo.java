@@ -24,15 +24,15 @@ public class RigaGruppo extends JPanel {
 		add(lblIcona, "cell 0 0, spany 2");
 		
 		JLabel lblNomeGruppo = new JLabel(nome);
-		add(lblNomeGruppo, "cell 1 0");
+		add(lblNomeGruppo, "cell 1 0, growx, wmin 0");
 		
 		JLabel lblDescrizione = new JLabel(descrizione);
-		add(lblDescrizione, "cell 1 1");
+		add(lblDescrizione, "cell 1 1, growx, wmin 0");
 		
 		JLabel lblNumeroMembri = new JLabel("Membri: " + numeroMembri);
-		add(lblNumeroMembri, "cell 2 1");
+		add(lblNumeroMembri, "cell 2 1,alignx right");
 		
 		JLabel lblDataCreazione = new JLabel(data != null ? new SimpleDateFormat("dd/MM/yyyy").format(data) : "--/--/----");
-		add(lblDataCreazione, "cell 2 0");
+		add(lblDataCreazione, "cell 2 0,alignx right");
 	}
 }

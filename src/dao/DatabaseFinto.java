@@ -30,7 +30,7 @@ class DatabaseFinto {
 		profili.add(antonio);
 
 		Gruppo forzaNapoli = new Gruppo(12L, "ForzaNapoli", "O ciucc e' ferito, ma nun e' mmuort!");
-		Gruppo hamburgeria = new Gruppo(14L, "Hamburgeria", "Solamente il meglio del sud Italia! provare per credere, e favorire, s'intende!");
+		Gruppo hamburgeria = new Gruppo(14L, "Hamburgeria", "Solamente il meglio del sud Italia! provare per credere, e favorire, s'intende!AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA");
 
 		gruppi.add(forzaNapoli);
 		gruppi.add(hamburgeria);

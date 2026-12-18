@@ -14,13 +14,14 @@ import java.sql.Date;
 import java.util.ArrayList;
 
 import javax.swing.JButton;
+import javax.swing.ScrollPaneConstants;
 
 public class SchermataHome extends PannelloBase {
 
 	private static final long serialVersionUID = 1L;
 	
 	private ControllerGruppi controllerGruppi;
-	private JPanel pannelloListaGruppi;
+	private PannelloScrollabile pannelloListaGruppi;
 
 	/**
 	 * Create the panel.
@@ -56,9 +57,9 @@ public class SchermataHome extends PannelloBase {
 		JScrollPane scrollPaneGruppi = new JScrollPane();
 		pannelloCard.add(scrollPaneGruppi, "cell 0 1,span 2,grow");
 		
-		pannelloListaGruppi = new JPanel();
+		pannelloListaGruppi = new PannelloScrollabile();
 		scrollPaneGruppi.setViewportView(pannelloListaGruppi);
-		pannelloListaGruppi.setLayout(new MigLayout("wrap 1, fillx, insets 0", "[grow, fill]", "[]"));
+		pannelloListaGruppi.setLayout(new MigLayout("wrap 1, fillx, insets 0", "[0px:, grow, fill]", "[]"));
 	}
 
 	public void mostraNessunGruppo() {
