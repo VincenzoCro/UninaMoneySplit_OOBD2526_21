@@ -5,7 +5,7 @@ Interfaccia appartenente al livello **DAO** usata per l'accesso ai dati di ogni 
 
 ## Responsabilità e collaborazioni
 - **Responsabilità principali:** Impone alla classe che si occupa della comunicazione con il **database** di implementare i metodi per il salvataggio e l'estrazione di elementi della classe `Gruppo`.
-- **Classi coinvolte:** La classe 'ControllerGruppi' utilizza questa classe. E' implementata dalla classe **DAO** specifica relativa al tipo di **database**. L'applicativo attinge ai dati da un **database SQL**.
+- **Classi coinvolte:** La classe `ControllerGruppi` utilizza questa classe. E' implementata dalla classe **DAO** specifica relativa al tipo di **database**. L'applicativo attinge ai dati da un **database SQL**.
 
 ## Attributi
 Priva di attributi.
