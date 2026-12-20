@@ -1,6 +1,7 @@
 package controllers;
 
 import java.sql.Date;
+import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
@@ -43,17 +44,22 @@ public class ControllerGruppi {
 	}
 	
 	private void popolaListaGruppi() {
-		List<Gruppo> gruppi = new ArrayList<>();
-		gruppi = gruppoDAO.getGruppiDi(sessioneUtente.getProfiloLoggato());
-		
-		if(gruppi.isEmpty())
-			schermataHome.mostraNessunGruppo();
-		else {
-			schermataHome.svuotaListaGruppi();
-			for (Gruppo g: gruppi) {
-				int numeroMembri = partecipazioneDAO.contaMembriGruppo(g);
-				schermataHome.aggiungiRigaGruppo(g.getId(), g.getNome(), g.getDescrizione(), numeroMembri, g.getDataCreazione());
+		try {
+			List<Gruppo> gruppi = new ArrayList<>();
+			gruppi = gruppoDAO.getGruppiDi(sessioneUtente.getProfiloLoggato());
+			
+			if(gruppi.isEmpty())
+				schermataHome.mostraNessunGruppo();
+			else {
+				schermataHome.svuotaListaGruppi();
+				for (Gruppo g: gruppi) {
+					int numeroMembri = partecipazioneDAO.contaMembriGruppo(g);
+					schermataHome.aggiungiRigaGruppo(g.getId(), g.getNome(), g.getDescrizione(), numeroMembri, g.getDataCreazione());
+				}
 			}
+		} catch (SQLException e) {
+			e.printStackTrace();
+			schermataHome.mostraErrore("Errore database", "Errore di connessione al database.");
 		}	
 	}
 
