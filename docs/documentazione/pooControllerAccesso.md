@@ -9,7 +9,7 @@ Controller guardiano delle porte dell'applicazione, dedicato alle operazioni di 
 
 ## Attributi
 - `sessioneUtente: SessioneUtente`: Necessario per impostare l'utente loggato dopo avvenuto accesso.
-- `profiloDAO: ProfiloDAO`: Il **DAO** contenente tutte le istanze di `Profilo` presenti nel database collegato. Il tipo specificato è un'interfaccia e nel costruttore di questa classe deve essere specificata l'implementazione di questo campo.
+- `profiloDAO: ProfiloDAO`: Il **DAO** incaricato di accedere alle istanze di `Profilo` presenti nel database utilizzato. Il tipo specificato è un'interfaccia e nell'istanziamento dell'elemento relativo a questo riferimento è necessario specificarne l'implementazione.
 - `schermataAccesso: SchermataAccesso`: Il `PannelloBase` controllato per eseguire l'accesso.
 - `schermataRegistrazione: SchermataRegistrazione`: Il `PannelloBase` controllato per eseguire la registrazione.
 - `navigatore: Navigatore`: Controller a cui viene delegato il compito di cambiare il `PannelloBase` sul `MainFrame` e di ricordare le schermate precedenti.

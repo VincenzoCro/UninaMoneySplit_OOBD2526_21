@@ -10,7 +10,7 @@ Controller incaricato di gestire le operazioni che coinvolgono maggiormente la c
 ## Attributi
 - `sessioneUtente: SessioneUtente`: Utilizzato per conservare e recuperare le informazioni sulla sessione dell'utente, come il riferimento al `Profilo` in uso e al `Gruppo` selezionato. E' **final**.
 - `navigatore: Navigatore`: Controller a cui viene delegato il compito di cambiare il `PannelloBase` sul `MainFrame` e di ricordare le schermate precedenti. E' **final**.
-- `gruppoDAO: GruppoDAO`: Il **DAO** incaricato di accedere alle istanze di `Gruppo` presenti nel database utilizzato. Il tipo specificato è un'interfaccia e nel costruttore di questa classe deve essere specificata l'implementazione di questo campo.
+- `gruppoDAO: GruppoDAO`: Il **DAO** incaricato di accedere alle istanze di `Gruppo` presenti nel database utilizzato. Il tipo specificato è un'interfaccia e nell'istanziamento dell'elemento relativo a questo riferimento è necessario specificarne l'implementazione.
 - `schermataHome: SchermataHome`: Il `PannelloBase` cuore dell'applicazione da cui è possibile visualizzare principalmente i gruppi dell'utente e navigare ad altre pagine, come l'elenco degli inviti, dettagli su un gruppo specifico o dell'utente e creazione di un nuovo gruppo.
 
 ## Metodi rilevanti
