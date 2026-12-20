@@ -15,12 +15,12 @@ Controller guardiano delle porte dell'applicazione, dedicato alle operazioni di 
 - `navigatore: Navigatore`: Controller a cui viene delegato il compito di cambiare il `PannelloBase` sul `MainFrame` e di ricordare le schermate precedenti.
 
 ## Metodi rilevanti
-- `loginProfilo(username, password): void`: Prende in input username e password inseriti dall'utente nella schermata d'accesso e tenta di eseguire l'accesso all'applicazione. Valida i campi inseriti, recupera il profilo corrispondente all'username, verifica che la password inserita coincida con quella del profilo estratto dal database e se tutte le precedenti operazioni sono andate a buon fine, imposta l'utente loggato in `sessioneUtente` come l'utente ottenuto e passa il controllo al `ControllerGruppi`. In caso contrario vengono lanciate varie eccezioni legate al business oppure ad errori lato database.
-- `validaCredenziali(username, password): void`: Chiama il metodo validaCampo su tutti i suoi parametri di input. Lancia `CampoNonValidoException`.
-- `validaCredenziali(username, password, passwordRipetuta): void`: Versione di `validaCredenziali` con due password, usata per la registrazione. Lancia `CampoNonValidoException`.
-- `validaCampo(username): void`: Verifica che la stringa `username` rispetti i vincoli di esistenza dell'attributo. Lancia `CampoNonValidoException`.
-- `validaCampo(password): void`: Verifica che l'array di char `password` rispetti i vincoli di esistenza dell'attributo. Lancia `CampoNonValidoException`.
-- `registraProfilo(username, password, passwordRipetuta): void`: Dopo aver validato le credenziali con cui si vuole creare un nuovo Profilo, e verificato che l'username non sia già in uso da un altro utente, crea un `nuovoProfilo` e lo salva in `profiloDAO`. Questa operazione riporta alla schermata di accesso. 
+- `loginProfilo(String username, char[] password): void`: Prende in input username e password inseriti dall'utente nella schermata d'accesso e tenta di eseguire l'accesso all'applicazione. Valida i campi inseriti, recupera il profilo corrispondente all'username, verifica che la password inserita coincida con quella del profilo estratto dal database e se tutte le precedenti operazioni sono andate a buon fine, imposta l'utente loggato in `sessioneUtente` come l'utente ottenuto e passa il controllo al `ControllerGruppi`. In caso contrario vengono lanciate varie eccezioni legate al business oppure ad errori lato database.
+- `validaCredenziali(String username, char[] password): void`: Chiama il metodo validaCampo su tutti i suoi parametri di input. Lancia `CampoNonValidoException`.
+- `validaCredenziali(String username, char[] password, char[] passwordRipetuta): void`: Versione di `validaCredenziali` con due password, usata per la registrazione. Lancia `CampoNonValidoException`.
+- `validaCampo(String username): void`: Verifica che la stringa `username` rispetti i vincoli di esistenza dell'attributo. Lancia `CampoNonValidoException`.
+- `validaCampo(char[] password): void`: Verifica che l'array di char `password` rispetti i vincoli di esistenza dell'attributo. Lancia `CampoNonValidoException`.
+- `registraProfilo(String username, char[] password, char[] passwordRipetuta): void`: Dopo aver validato le credenziali con cui si vuole creare un nuovo Profilo, e verificato che l'username non sia già in uso da un altro utente, crea un `nuovoProfilo` e lo salva in `profiloDAO`. Questa operazione riporta alla schermata di accesso. 
 
 
 ## Scelte progettuali
