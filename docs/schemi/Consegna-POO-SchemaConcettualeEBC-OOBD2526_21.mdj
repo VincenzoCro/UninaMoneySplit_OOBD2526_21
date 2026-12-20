@@ -8941,7 +8941,7 @@
 											"top": 1152,
 											"width": 291.13232421875,
 											"height": 13,
-											"text": "+getGruppiDiUtente(utente: Profilo): List<Gruppo>",
+											"text": "+getGruppiDi(profilo: Profilo): List<Gruppo>",
 											"horizontalAlignment": 0
 										},
 										{
@@ -8978,25 +8978,7 @@
 											"top": 1167,
 											"width": 291.13232421875,
 											"height": 13,
-											"text": "+salvaGruppo(gruppo Gruppo): void",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGeoVCNKxTWj9k=",
-											"_parent": {
-												"$ref": "AAAAAAGene87tzf3I/g="
-											},
-											"model": {
-												"$ref": "AAAAAAGeoVCNFBSyQLk="
-											},
-											"font": "Arial;13;0",
-											"parentStyle": true,
-											"left": 1469,
-											"top": 1182,
-											"width": 291.13232421875,
-											"height": 13,
-											"text": "+trovaPerId(idGruppo: INT): Gruppo",
+											"text": "+salvaGruppo(gruppo: Gruppo): void",
 											"horizontalAlignment": 0
 										}
 									],
@@ -9005,7 +8987,7 @@
 									"left": 1464,
 									"top": 1147,
 									"width": 301.13232421875,
-									"height": 53
+									"height": 38
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -22235,7 +22217,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGene87tjfu5ns="
 							},
-							"name": "getGruppiDiUtente",
+							"name": "getGruppiDi",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -22243,7 +22225,7 @@
 									"_parent": {
 										"$ref": "AAAAAAGene+cglbaaYQ="
 									},
-									"name": "utente",
+									"name": "profilo",
 									"type": {
 										"$ref": "AAAAAAGdubjwd5UK0kM="
 									}
@@ -22281,8 +22263,10 @@
 									"_parent": {
 										"$ref": "AAAAAAGeoTXMVJPHflk="
 									},
-									"name": "gruppo Gruppo",
-									"type": ""
+									"name": "gruppo",
+									"type": {
+										"$ref": "AAAAAAGducBKlZ2oRBQ="
+									}
 								},
 								{
 									"_type": "UMLParameter",
@@ -22291,36 +22275,6 @@
 										"$ref": "AAAAAAGeoTXMVJPHflk="
 									},
 									"type": "void",
-									"direction": "return"
-								}
-							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGeoVCNFBSyQLk=",
-							"_parent": {
-								"$ref": "AAAAAAGene87tjfu5ns="
-							},
-							"name": "trovaPerId",
-							"parameters": [
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGeoVFfGxZpaIY=",
-									"_parent": {
-										"$ref": "AAAAAAGeoVCNFBSyQLk="
-									},
-									"name": "idGruppo",
-									"type": "INT"
-								},
-								{
-									"_type": "UMLParameter",
-									"_id": "AAAAAAGeoVFfHBZqXpg=",
-									"_parent": {
-										"$ref": "AAAAAAGeoVCNFBSyQLk="
-									},
-									"type": {
-										"$ref": "AAAAAAGducBKlZ2oRBQ="
-									},
 									"direction": "return"
 								}
 							]
