@@ -8,4 +8,21 @@ public class Partecipazione {
 	
 	private Gruppo gruppo;
 	private Profilo profilo;
+	
+	public Partecipazione(Profilo profilo, Gruppo gruppo) {
+		this.profilo = profilo;
+		this.gruppo = gruppo;
+	}
+
+	public Date getDataCreazione() {
+		return dataCreazione;
+	}
+
+	public Gruppo getGruppo() {
+		return gruppo;
+	}
+
+	public Profilo getProfilo() {
+		return profilo;
+	}
 }
